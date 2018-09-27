@@ -1,4 +1,5 @@
-Symbolic Logic Truth Table Generator Wiki:
+Sentential logic
 
 Basic Use
+
 Logical Operations
