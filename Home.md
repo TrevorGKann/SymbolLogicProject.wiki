@@ -1,5 +1,5 @@
-Sentential logic
+[Sentential logic]
 
-Basic Use
+[Basic Use](https://github.com/TrevorGKann/SymbolLogicProject/wiki/Basic-Use)
 
-Logical Operations
+[Logical Operations]
