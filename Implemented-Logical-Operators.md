@@ -1,4 +1,5 @@
-Logical operators that have been implemented thus far:
+### Logical operators that have been implemented thus far:
+------
 
 
 **Not (~)**
